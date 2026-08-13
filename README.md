@@ -6,7 +6,7 @@
 
 Usage:
 
-1. 检查软件包是否安装 `ip6tables kmod-ipt-nat6 kmod-ip6tables kmod-ip6tables-extra`，如若没有，请 ssh 运行 `opkg update && opkg install ip6tables kmod-ipt-nat6 kmod-ip6tables kmod-ip6tables-extra` 安装
+1. 检查软件包是否安装 `ip6tables kmod-ipt-nat6 kmod-ip6tables`，如若没有，请 ssh 运行 `opkg update && opkg install ip6tables kmod-ipt-nat6 kmod-ip6tables` 安装
 
 2. 运行 ipv6nat.sh 脚本
 
